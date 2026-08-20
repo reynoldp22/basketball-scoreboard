@@ -1,0 +1,168 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="basketball.css">
+        <title>Basketball Leaderboard</title>
+    </head>
+
+    <body>
+        <div class="container">
+
+            <div class="team">
+                <h1>HOME</h1>
+                <h2 id="point1-el"></h2>
+                
+                <button onclick="homePlus1()">+1</button>
+                <button onclick="homePlus2()">+2</button>
+                <button onclick="homePlus3()">+3</button>
+            </div>
+
+            <div class="team">
+                <h1>GUEST</h1>
+                <h2 id="point2-el"></h2>
+                <button onclick="guestPlus1()">+1</button>
+                <button onclick="guestPlus2()">+2</button>
+                <button onclick="guestPlus3()">+3</button>
+            </div>
+
+        </div>
+
+        <div class="team">
+            <h2 id = "timer-el">1:30</h2>
+            <button onclick="startTimer()">START</button>
+            <button onclick="stopTimer()">STOP</button>
+        </div>
+
+
+        <div class="game">
+            <!-- HOME PLAYER FOULS -->
+             <div class="foul-board">
+                <h2>HOME FOULS</h2>
+                <div class="player">
+                    <span>Player 1</span>
+                    <span id="home-foul-1">0</span>
+                    <button onclick="addFoul('home', 1)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 2</span>
+                    <span id="home-foul-2">0</span>
+                    <button onclick="addFoul('home', 2)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 3</span>
+                    <span id="home-foul-3">0</span>
+                    <button onclick="addFoul('home', 3)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 4</span>
+                    <span id="home-foul-4">0</span>
+                    <button onclick="addFoul('home', 4)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 5</span>
+                    <span id="home-foul-5">0</span>
+                    <button onclick="addFoul('home', 5)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 6</span>
+                    <span id="home-foul-6">0</span>
+                    <button onclick="addFoul('home', 6)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 7</span>
+                    <span id="home-foul-7">0</span>
+                    <button onclick="addFoul('home', 7)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 8</span>
+                    <span id="home-foul-8">0</span>
+                    <button onclick="addFoul('home', 8)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 9</span>
+                    <span id="home-foul-9">0</span>
+                    <button onclick="addFoul('home', 9)">+1</button>
+                </div>
+
+                <div class="player">
+                    <span>Player 10</span>
+                    <span id="home-foul-10">0</span>
+                    <button onclick="addFoul('home', 10)">+1</button>
+                </div>
+             </div>
+        </div>
+
+        <!-- GUEST PLAYER FOULS -->
+        <div class="foul-board">
+            <h2>GUEST FOULS</h2>
+
+            <div class="player">
+                <span>Player 1</span>
+                <span id="guest-foul-1">0</span>
+                <button onclick="addFoul('guest', 1)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 2</span>
+                <span id="guest-foul-2">0</span>
+                <button onclick="addFoul('guest', 2)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 3</span>
+                <span id="guest-foul-3">0</span>
+                <button onclick="addFoul('guest', 3)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 4</span>
+                <span id="guest-foul-4">0</span>
+                <button onclick="addFoul('guest', 4)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 5</span>
+                <span id="guest-foul-5">0</span>
+                <button onclick="addFoul('guest', 5)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 6</span>
+                <span id="guest-foul-6">0</span>
+                <button onclick="addFoul('guest', 6)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 7</span>
+                <span id="guest-foul-7">0</span>
+                <button onclick="addFoul('guest', 7)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 8</span>
+                <span id="guest-foul-8">0</span>
+                <button onclick="addFoul('guest', 8)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 9</span>
+                <span id="guest-foul-9">0</span>
+                <button onclick="addFoul('guest', 9)">+1</button>
+            </div>
+
+            <div class="player">
+                <span>Player 10</span>
+                <span id="guest-foul-10">0</span>
+                <button onclick="addFoul('guest', 10)">+1</button>
+            </div>
+        </div>
+        <script src="basketball.js"></script>
+    </body>
+</html>

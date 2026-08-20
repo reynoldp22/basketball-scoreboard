@@ -1,0 +1,234 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #1b244a;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+/* =========================
+   LAYOUT UTAMA
+   ========================= */
+
+.game {
+    width: 100%;
+    max-width: 1300px;
+
+    margin: 0 auto;
+    padding: 50px 30px;
+
+    display: grid;
+
+    /* kiri | tengah | kanan */
+    grid-template-columns: 280px 1fr 280px;
+
+    gap: 50px;
+    align-items: start;
+}
+
+
+/* =========================
+   SCOREBOARD TENGAH
+   ========================= */
+
+.scoreboard {
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* HOME + GUEST */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+
+    margin: 0;
+}
+
+
+.team {
+    width: 200px;
+    text-align: center;
+}
+
+
+.team h1 {
+    font-size: 40px;
+    margin: 0 0 20px 0;
+}
+
+
+/* ANGKA SCORE */
+.team h2 {
+    width: 160px;
+    height: 150px;
+
+    margin: 0 auto 25px auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #080001;
+    color: #f94f6d;
+
+    font-family: monospace;
+    font-size: 90px;
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   BUTTON
+   ========================= */
+
+button {
+    background-color: transparent;
+    color: #9aabd8;
+
+    border: 2px solid #9aabd8;
+    border-radius: 6px;
+
+    padding: 9px 13px;
+    margin: 3px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+button:hover {
+    background-color: #9aabd8;
+    color: #1b244a;
+}
+
+
+/* =========================
+   TIMER
+   ========================= */
+
+#timer-el {
+    width: 200px;
+
+    margin: 60px auto 20px auto;
+    padding: 15px;
+
+    background-color: #080001;
+    color: #f94f6d;
+
+    font-family: monospace;
+    font-size: 55px;
+
+    text-align: center;
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   FOUL BOARD KIRI & KANAN
+   ========================= */
+
+.foul-board {
+    width: 100%;
+
+    background-color: #111936;
+
+    border: 2px solid #374269;
+    border-radius: 12px;
+
+    padding: 20px;
+}
+
+
+.foul-board h2 {
+    margin: 0 0 20px 0;
+
+    text-align: center;
+
+    font-size: 23px;
+}
+
+
+/* SETIAP PEMAIN */
+.player {
+    display: grid;
+
+    /* nama | foul | tombol */
+    grid-template-columns: 1fr 40px 50px;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 8px 0;
+
+    border-bottom: 1px solid #374269;
+}
+
+
+.player:last-child {
+    border-bottom: none;
+}
+
+
+.player span:first-child {
+    font-size: 16px;
+}
+
+
+/* ANGKA FOUL */
+.player span:nth-child(2) {
+    color: #f94f6d;
+
+    font-family: monospace;
+    font-size: 25px;
+
+    text-align: center;
+}
+
+
+/* Tombol +1 khusus foul */
+.player button {
+    padding: 5px 8px;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 1000px) {
+
+    .game {
+        grid-template-columns: 1fr;
+    }
+
+    .scoreboard {
+        order: 1;
+    }
+
+    .foul-board {
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .container {
+        gap: 30px;
+    }
+}
